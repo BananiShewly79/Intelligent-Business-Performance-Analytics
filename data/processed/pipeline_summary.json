@@ -1,0 +1,99 @@
+{
+  "quality_report": {
+    "initial_rows": 51290,
+    "final_rows": 51290,
+    "rows_removed": 0,
+    "whitespace_values_trimmed": 16,
+    "exact_row_duplicates": 0,
+    "duplicates_excluding_row_id": 0,
+    "split_order_product_lines": 38,
+    "invalid_date_rows_removed": 0,
+    "invalid_ship_before_order_removed": 0,
+    "invalid_numeric_rows_removed": 0,
+    "non_positive_sales_rows": 0,
+    "non_positive_quantity_rows": 0,
+    "out_of_range_discount_rows": 0,
+    "negative_shipping_rows": 0,
+    "loss_making_transactions": 12544,
+    "zero_profit_transactions": 668,
+    "postal_code_missing_count": 41296,
+    "postal_code_us_missing_count": 0,
+    "order_date_min": "2011-01-01",
+    "order_date_max": "2014-12-31",
+    "ship_date_min": "2011-01-03",
+    "ship_date_max": "2015-01-07",
+    "unique_order_ids": 25035,
+    "unique_customer_ids": 1590,
+    "unique_customer_names": 795,
+    "unique_product_ids": 10292,
+    "unique_product_names": 3788
+  },
+  "kpis": {
+    "total_sales": 12642501.909880001,
+    "total_profit": 1467457.2912800002,
+    "total_orders": 25035,
+    "total_customer_orders": 25753,
+    "total_quantity": 178312,
+    "total_shipping_cost": 1352820.69,
+    "avg_order_value": 504.9930860746955,
+    "profit_margin_pct": 11.607332960995604,
+    "unique_customers": 1590,
+    "unique_customer_names": 795,
+    "unique_products": 3788,
+    "avg_discount_pct": 14.290754533047378,
+    "loss_making_rows": 12544,
+    "loss_making_pct": 24.457009163579645
+  },
+  "rfm_concentration": {
+    "total_customers": 1590,
+    "top_10_pct_customers": 159,
+    "top_10_pct_revenue_share": 26.942872664294747,
+    "top_20_pct_customers": 318,
+    "top_20_pct_revenue_share": 46.748052639654276
+  },
+  "discount_correlation": {
+    "pearson_r_discount_profit": -0.3164901718272716,
+    "pearson_p_value": 0.0,
+    "spearman_rho_discount_profit": -0.5959692271186532,
+    "pearson_r_discount_margin": -0.8473578814658197
+  },
+  "best_forecast_model": "SARIMA(1,1,1)(1,1,0)[12]",
+  "forecast_metrics": [
+    {
+      "Model": "SARIMA(1,1,1)(1,1,0)[12]",
+      "MAE": 40765.85229211052,
+      "RMSE": 56071.11076772245,
+      "MAPE (%)": 9.51122163230945
+    },
+    {
+      "Model": "Holt-Winters",
+      "MAE": 49016.19595333156,
+      "RMSE": 59264.100041486534,
+      "MAPE (%)": 13.299195982924243
+    },
+    {
+      "Model": "Seasonal Naive",
+      "MAE": 74509.95176499999,
+      "RMSE": 90875.58486471843,
+      "MAPE (%)": 19.436512920794033
+    },
+    {
+      "Model": "Moving Average (6M)",
+      "MAE": 111807.94391999999,
+      "RMSE": 121965.54129833689,
+      "MAPE (%)": 33.14399305902887
+    }
+  ],
+  "artifacts": {
+    "cleaned_csv": "E:\\Intelligent-Business-Performance-Analytics\\data\\processed\\cleaned_superstore.csv",
+    "rfm_csv": "E:\\Intelligent-Business-Performance-Analytics\\data\\processed\\superstore_rfm.csv",
+    "forecast_csv": "E:\\Intelligent-Business-Performance-Analytics\\data\\processed\\sales_forecast_2015.csv",
+    "forecast_metrics_csv": "E:\\Intelligent-Business-Performance-Analytics\\data\\processed\\forecast_model_metrics.csv",
+    "sqlite_db": "E:\\Intelligent-Business-Performance-Analytics\\data\\processed\\superstore_analytics.db"
+  },
+  "top_category": "Technology",
+  "loss_making_subcategory": "Tables",
+  "top_market": "APAC",
+  "top_product_profit": "Canon imageCLASS 2200 Advanced Copier",
+  "top_rfm_segment": "Champions"
+}

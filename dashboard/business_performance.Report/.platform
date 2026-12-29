@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "business_performance"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "534ba6ed-8aa0-4105-88cb-3b48d2ea6a77"
+  }
+}

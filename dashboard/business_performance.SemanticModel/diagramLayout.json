@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 578.38305001469382,
+            "y": -9.9999999999999716
+          },
+          "nodeIndex": "CustomerRFM",
+          "nodeLineageTag": "5deead04-b347-4560-9f56-ef92fd3039a5",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 10,
+            "y": 57.985110779598358
+          },
+          "nodeIndex": "DateTable",
+          "nodeLineageTag": "1abd3e4c-3c04-428f-8cad-c3ebf5cb0660",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 852.38305001469371,
+            "y": 66.422348979922333
+          },
+          "nodeIndex": "Forecast2015",
+          "nodeLineageTag": "797fda6d-4526-41af-9843-7eaf6943f750",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 294.20156119318511,
+            "y": 22.844697959844666
+          },
+          "nodeIndex": "Sales",
+          "nodeLineageTag": "ff88408a-315d-49f9-845e-be7e5a2d0497",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
